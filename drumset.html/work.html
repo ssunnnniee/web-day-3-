@@ -1,0 +1,94 @@
+<body>
+
+    <h1>My Interactive DrumSet</h1>
+    <p>Click on a drum to play its sound!</p>
+     
+    <img id="kick" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSACPlyi5GlH_CBvCoIJnB_JFJKu-yIq6RUhuBV-rIIyg&s=10">
+    <img id="bell" src="https://www.steveweissmusic.com/cdn/shop/files/latin-percussion-ice-bell-9-lp403.jpg?v=1788834939">
+    <img id="clap" src="https://res.cloudinary.com/da1zmp1ib/image/upload/v1771828994/why-is-gonorrhoea-called-the-clap-the-history-of-sti-names-explained_d9zfwz.jpg">
+    <img id="snap" src="https://media.istockphoto.com/id/453161923/photo/finger-snapping.jpg?s=612x612&w=0&k=20&c=3_2EOIk0D3R3IYjG6jKGa7nQYXXCFivIWu3Xy0-cgVk=">
+    <img id="snare" src="https://m.media-amazon.com/images/I/713M45h-MPL.jpg">
+    <img id="hihat" src="https://target.scene7.com/is/image/Target/GUEST_fdf432bc-a191-474f-a409-8f7127a400f2">
+    <img id="tom" src="https://rogersdrumsusa.com/cdn/shop/files/rs-0812t-bbb_w-2048_001.jpg?v=1792712480&width=1920">
+
+</body>
+
+
+<script>
+
+    const kick = document.getElementById("kick");
+
+        function playKick() {
+            const kickSound = new Audio("sounds/Kick.wav");
+            kickSound.play();
+        }
+
+        kick.addEventListener("click", playKick);
+
+    
+    const snare = document.getElementById("snare");
+
+        function playSnare() {
+            const snareSound = new Audio("sounds/Snare.wav");
+            snareSound.play();
+        }
+
+        snare.addEventListener("click", playSnare);
+
+    
+    const hihat = document.getElementById("hihat");
+
+        function playHihat() {
+            const hihatSound = new Audio("sounds/Hihat.wav");
+            hihatSound.play();
+        }
+
+        hihat.addEventListener("click", playHihat);
+
+    const snap = document.getElementById("snap");
+
+        function playSnap() {
+            const snapSound = new Audio("sounds/Snap.wav");
+            snapSound.play();
+        }
+
+        snap.addEventListener("click", playSnap);
+
+    const bell = document.getElementById("bell");
+
+        function playBell() {
+            const bellSound = new Audio("sounds/bell.wav");
+            bellSound.play();
+        }
+
+        bell.addEventListener("click", playBell);
+
+    const clap = document.getElementById("clap");
+
+        function playClap() {
+            const clapSound = new Audio("sounds/clap.wav");
+            clapSound.play();
+        }
+
+        clap.addEventListener("click", playClap);
+
+    const tom = document.getElementById("tom");
+
+        function playTom() {
+            const tomSound = new Audio("sounds/tom.wav");
+            tomSound.play();
+        }
+
+        tom.addEventListener("click", playTom);
+        
+    
+    const button = document.getElementById("colorChnageButton");
+
+        function <changePageColor(){
+            document.body.style.backgroundColor = "red";
+        }
+
+
+
+</script>
+
